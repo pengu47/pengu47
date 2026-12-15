@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f3a6c0,50:ffc7da,100:fff5f8&height=240&section=header&text=hello%2C%20pengu&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=52&desc=%E2%9C%A7%20%E2%99%A1%20%E2%9C%A7%20%E2%99%A1%20%E2%9C%A7&descSize=20&descAlignY=24" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=F08BB4&center=true&vCenter=true&width=540&lines=designing+tiny+cute+things;making+pink+Notion+widgets;learning+by+building" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&pause=1000&color=F08BB4&center=true&vCenter=true&width=540&lines=designing+tiny+cute+things;making+pink+Notion+widgets;learning+by+building" alt="typing intro" />
 
 —
 
